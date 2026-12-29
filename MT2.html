@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bookstore</title>
+</head>
+<style>
+    body {
+        font-family: Arial;
+        margin: 20px;
+    }
+    header {
+        background: rgb(53, 13, 13);
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 10px;
+    }
+    .book {
+        text-align: center;
+        border-radius: 7px;
+        box-shadow: 0 2px 4px #ccc;
+        overflow: hidden;
+    }
+    .book h3 {
+        background: #f3e5d8;
+        padding: 18px;
+        margin: 0;
+        font-size: 13px;
+    }
+    .book p {
+        font-size: 11px;
+        padding: 8px;
+        margin: 0;
+    }
+    @media (max-width: 992px) {
+        .container {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        header {
+            background: teal;
+        }
+    }
+    @media (max-width: 600px) {
+        .container {
+            grid-template-columns: 1fr;
+        }
+        header {
+            background: #503630;
+        }
+    }   
+    @media (max-width: 400px) {
+        .container {
+            grid-template-columns: 1fr;
+        }
+        header {
+            background: brown;
+        }
+    }
+
+
+</style>
+
+<body>
+    <header>
+        <p>Online Book Store</p>
+    </header>
+    <div class="container">
+        <div class="book">
+            <h3>Python</h3>
+            <p>Rs.350</p>
+        </div>
+        <div class="book">
+            <h3>Java</h3>
+            <p>Rs.420</p>
+        </div>
+        <div class="book">
+            <h3>Web Design</h3>
+            <p>Rs.300</p>
+        </div>
+        <div class="book">
+            <h3>Database</h3>
+            <p>Rs.380</p>
+        </div>
+        <div class="book">
+            <h3>Networks</h3>
+            <p>Rs.410</p> 
+        </div>
+        <div class="book">
+            <h3>AI Basics</h3> 
+            <p>Rs.450</p>
+        </div>  
+    
+
+        </div>
+
+            
+    </div>
+</body>
+</html>
